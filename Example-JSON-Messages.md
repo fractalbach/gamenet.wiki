@@ -53,12 +53,12 @@ These are from the server.
 # AbstractEvent
 
 
-// unique event id
-// id of event source
- // id of target, or null
-// type of source obj
-// type of target obj
-// id of event responded to, or null
+* // unique event id
+* // id of event source
+*  // id of target, or null
+* // type of source obj
+* // type of target obj
+* // id of event responded to, or null
 ~~~json
 "AbstractEvent": {
   "id": 12345, 
