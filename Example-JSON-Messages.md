@@ -48,3 +48,19 @@ These are from the server.
   }
 }
 ~~~
+
+
+# AbstractEvent
+
+~~~json
+    "AbstractEvent": {
+      "id": 12345, // unique event id
+      "eventType": 0,
+      "sourceId": 12345, // id of event source
+      "targetId": 12345, // id of target, or null
+      "sourceType": 0, // type of source obj
+      "targetType": 1, // type of target obj
+      // id of event responded to, or null
+      "responseId": 12345
+    }
+~~~
