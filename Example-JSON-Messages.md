@@ -1,3 +1,35 @@
+# Abstract Event 
+
+~~~json
+"AbstractEvent": {
+  "id": 12345, 
+  "eventType": 0,
+  "sourceId": 12345, 
+  "targetId": 12345,
+  "sourceType": 0, 
+  "targetType": 1, 
+  "responseId": 12345
+}
+~~~
+
+
+How the structure is represented on the server:
+
+~~~go
+type AbstractEvent struct {
+
+    EventId int 
+    SourceId int
+    TargetId int
+
+    EventType string 
+    TargetType string 
+    SourceType string
+
+    Position []int 
+    
+}
+~~~
 
 # Example Game State
 
@@ -59,14 +91,3 @@ These are from the server.
 * // type of source obj
 * // type of target obj
 * // id of event responded to, or null
-~~~json
-"AbstractEvent": {
-  "id": 12345, 
-  "eventType": 0,
-  "sourceId": 12345, 
-  "targetId": 12345,
-  "sourceType": 0, 
-  "targetType": 1, 
-  "responseId": 12345
-}
-~~~
