@@ -1,21 +1,27 @@
 # Abstract Event 
 
 ~~~json
-"AbstractEvent": {
-  "id": 12345, 
-  "eventType": 0,
-  "sourceId": 12345, 
-  "targetId": 12345,
-  "sourceType": 0, 
-  "targetType": 1, 
-  "responseId": 12345
+{
+  "AbstractEvent": {
+    "EventId": 12345,
+    "SourceId": 12345,
+    "TargetId": 1234,
+    "EventType": "move",
+    "SourceType": "PlayerClient",
+    "TargetType": "Server",
+    "Position": [
+      0.132,
+      0.234,
+      0.352
+    ]
+  }
 }
 ~~~
 
 
 How the structure is represented on the server:
 
-~~~go
+~~~golang
 type AbstractEvent struct {
 
     EventId int 
