@@ -52,15 +52,21 @@ These are from the server.
 
 # AbstractEvent
 
+
+// unique event id
+// id of event source
+ // id of target, or null
+// type of source obj
+// type of target obj
+// id of event responded to, or null
 ~~~json
-    "AbstractEvent": {
-      "id": 12345, // unique event id
-      "eventType": 0,
-      "sourceId": 12345, // id of event source
-      "targetId": 12345, // id of target, or null
-      "sourceType": 0, // type of source obj
-      "targetType": 1, // type of target obj
-      // id of event responded to, or null
-      "responseId": 12345
-    }
+"AbstractEvent": {
+  "id": 12345, 
+  "eventType": 0,
+  "sourceId": 12345, 
+  "targetId": 12345,
+  "sourceType": 0, 
+  "targetType": 1, 
+  "responseId": 12345
+}
 ~~~
